@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TazaPak — Полная презентация</title>
+  <meta name="description" content="TazaPak — умное сиденье для унитаза с автоматическим дозатором гигиенической пленки. Полная презентация: возможности, тарифы, галерея, материалы и контакты.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🧻</text></svg>">
+  <style>
+    :root{--bg:#f5f7fa;--card:#ffffff;--accent:#0f6b63;--accent-2:#e3b23c;--muted:#6b7680;--glass:rgba(255,255,255,0.6);--radius:14px;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#122326}
+    a{color:inherit}
+    header{background:linear-gradient(90deg, rgba(15,107,99,0.95), rgba(12,85,80,0.95)), url('https://www.navisani.com/wp-content/uploads/2018/07/slider1-1.jpg') center/cover no-repeat;color:white;padding:64px 16px}
+    .container{max-width:1200px;margin:0 auto;padding:0 20px}
+    .topbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#19b2c1);display:grid;place-items:center;color:white;font-weight:800}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-left:16px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:28px 0}
+    .headline{font-size:38px;line-height:1.03;margin:0 0 12px}
+    .lead{color:rgba(255,255,255,0.9);margin-bottom:18px;font-size:17px}
+    .cta-row{display:flex;gap:12px}
+    .btn{padding:12px 18px;border-radius:12px;border:0;cursor:pointer;font-weight:700}
+    .btn.primary{background:var(--accent-2);color:#07201f}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.12);color:white}
+    .mock{background:rgba(255,255,255,0.06);padding:18px;border-radius:14px;box-shadow:0 10px 30px rgba(3,30,26,0.15);}
+
+    section{padding:48px 0}
+    h2{font-size:26px;margin:0 0 18px;color:var(--accent)}
+    .grid{display:grid;gap:18px}
+
+    /* features */
+    .features{grid-template-columns:repeat(3,1fr)}
+    .feature{background:var(--card);padding:22px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.06)}
+    .feature h3{margin:0 0 8px}
+    .feature p{margin:0;color:var(--muted)}
+
+    /* how it works */
+    .how{display:flex;gap:18px;align-items:stretch}
+    .how .steps{flex:1;display:flex;flex-direction:column;gap:12px}
+    .step{display:flex;gap:12px;align-items:flex-start;background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.05)}
+    .step .num{width:48px;height:48px;border-radius:10px;background:var(--accent);color:white;display:grid;place-items:center;font-weight:800}
+    .how .visual{width:420px;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,0.08)}
+    .how .visual img{width:100%;display:block}
+
+    /* pricing */
+    .pricing{grid-template-columns:repeat(4,1fr);gap:18px}
+    .price{background:linear-gradient(180deg,#fff,#f7fffb);padding:20px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.06);text-align:center}
+    .price h3{margin:6px 0 8px;color:#0c5950}
+    .price .price-num{font-size:22px;font-weight:800;margin:8px 0}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--accent-2);color:#07201f;font-weight:700}
+
+    /* gallery */
+    .gallery{grid-template-columns:repeat(3,1fr)}
+    .gallery .big{grid-column:span 2}
+    .gallery img{width:100%;height:260px;object-contain:fill;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,0.08)}
+
+    /* materials */
+    .materials{display:flex;gap:18px;flex-wrap:wrap}
+    .mat{background:var(--card);padding:16px;border-radius:12px;flex:1;min-width:220px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+
+    /* reviews */
+    .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .rev{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+
+    /* contact */
+    .contact{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    .map{border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    footer{padding:34px 0;background:#07201f;color:white}
+
+    /* responsive */
+    @media (max-width:1100px){.hero{grid-template-columns:1fr} .gallery{grid-template-columns:repeat(2,1fr)} .features{grid-template-columns:repeat(2,1fr)} .pricing{grid-template-columns:repeat(2,1fr)} .reviews{grid-template-columns:repeat(2,1fr)} .contact{grid-template-columns:1fr}}
+    @media (max-width:600px){.features{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.pricing{grid-template-columns:1fr}.how{flex-direction:column}.hero{padding-bottom:18px}}
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .center{display:grid;place-items:center}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <div class="logo">TP</div>
+        <div>
+          <div style="font-weight:800">TazaPak</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.86)">Решения для гигиены общественных туалетов</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#features">Преимущества</a>
+        <a href="#how">Как работает</a>
+        <a href="#pricing">Прайс</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#materials">Материалы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+
+    <div class="container hero">
+      <div>
+        <h1 class="headline">TazaPak — умное сиденье с автоматическим диспенсером пленки</h1>
+        <p class="lead">Полностью готовое решение для ресторанов, отелей, клиник и общественных помещений. Снижает контакт, улучшает репутацию и экономит расходы.</p>
+        <div class="cta-row">
+          <a href="https://wa.me/77066376920" target="_blank"><button class="btn primary">Запросить демо (WhatsApp)</button></a>
+          <button class="btn ghost" onclick="downloadBrochure()">Скачать брошюру</button>
+        </div>
+        <div style="margin-top:18px;color:rgba(255,255,255,0.9)">Одна рулонная пленка — <strong>130 использований</strong>. Бренд: <strong>TazaPak</strong>.</div>
+      </div>
+      <aside class="mock center">
+        <img src="logo.png" alt="TazaPak mock" style="max-width:380px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.18)">
+      </aside>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="features">
+      <h2>Почему TazaPak</h2>
+      <div class="grid features">
+        <div class="feature">
+          <h3>Чистота без контакта</h3>
+          <p class="muted">Автоматическая подача одноразовой пленки исключает прямой контакт с сиденьем. Быстро и надежно.</p>
+        </div>
+        <div class="feature">
+          <h3>Экономия расходников</h3>
+          <p class="muted">Точная длина раздачи и продуманная механика снижают расход пленки до 60–70% по сравнению с альтернативами.</p>
+        </div>
+        <div class="feature">
+          <h3>Простая сервисность</h3>
+          <p class="muted">Модульная конструкция: быстрая замена картриджа, доступ к контейнеру для использованной пленки.</p>
+        </div>
+        <div class="feature">
+          <h3>Подходит для любых унитазов</h3>
+          <p class="muted">Стандартные размеры и универсальные крепления упрощают установку в существующую сантехнику.</p>
+        </div>
+        <div class="feature">
+          <h3>Гарантия и поддержка</h3>
+          <p class="muted">Гарантия 12 месяцев, поставка запасных частей и обучающее видео для персонала.</p>
+        </div>
+        <div class="feature">
+          <h3>Экологичная плёнка</h3>
+          <p class="muted">Варианты биоразлагаемой пленки (PE/PLA) для устойчивых проектов.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Как это работает</h2>
+      <div class="how">
+        <div class="steps">
+          <div class="step"><div class="num">1</div><div><strong>Активация</strong><div class="muted">Датчик фиксирует подход пользователя и активирует подачу.</div></div></div>
+          <div class="step"><div class="num">2</div><div><strong>Покрытие</strong><div class="muted">Система подает тонкую пленку поверх сиденья — готово к использованию.</div></div></div>
+          <div class="step"><div class="num">3</div><div><strong>Срез</strong><div class="muted">После сеанса пленка аккуратно срезается и собирается в сменный контейнер.</div></div></div>
+          <div class="step"><div class="num">4</div><div><strong>Обслуживание</strong><div class="muted">Сбор использованной пленки и быстрая замена картриджа — всё просто и безопасно.</div></div></div>
+        </div>
+        <div class="visual"><img src="https://www.navisani.com/wp-content/uploads/2018/07/navisani-product-2.jpg" alt="how it works"></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Пакеты и цены</h2>
+      <div class="grid pricing">
+        <div class="price">
+          <div class="badge">Базовый</div>
+          <h3>Бесплатное сиденье</h3>
+          <div class="price-num">—</div>
+          <p class="muted">Сиденье предоставляется бесплатно. За расход — рулон пленки <strong>3 000 ₸</strong> (≈130 использований).</p>
+        </div>
+        <div class="price">
+          <div class="badge">Для клиник</div>
+          <h3>Аренда</h3>
+          <div class="price-num">50 000 ₸ / мес</div>
+          <p class="muted">Включает все расходные материалы (пленка) — оптимально для объектов с низкой проходимостью.</p>
+        </div>
+        <div class="price">
+          <div class="badge">Покупка</div>
+          <h3>Купить устройство</h3>
+          <div class="price-num">250 000 ₸</div>
+          <p class="muted">При покупке — рулон по акции <strong>2 500 ₸</strong>. Поддержка и обучение включены.</p>
+        </div>
+        <div class="price">
+          <div class="badge">Сеть</div>
+          <h3>Корпоратив</h3>
+          <div class="price-num">Индивидуально</div>
+          <p class="muted">Спецусловия для сетей ресторанов, отелей и госучреждений. Объемные скидки, сервис на точках.</p>
+        </div>
+      </div>
+      <div style="margin-top:18px;color:var(--muted)">* Все цены ориентировочные. Точные условия — по запросу.</div>
+    </section>
+
+    <section id="gallery">
+      <h2>Галерея — фото и материалы</h2>
+      <div class="grid gallery">
+        <div class="big"><img src="https://sc04.alicdn.com/kf/Hbbcfe40f7fda4defbcdb2fb4f029ec48F.jpg" alt="navisani hero"></div>
+        <img src="https://www.navisani.com/Content/upload/2018214737/201808101354285550839.png" alt="navisani 2">
+        <img src="https://www.navisani.com/uploads/12985/page/navisani-automatic-disposable-toilet-bowld4bdc.jpg" alt="navisani 3">
+        <img src="https://s.alicdn.com/@sc04/kf/Hf4ac526111b844da87d8ef0f1fbf27041/NAVISANI-Disposable-Toilet-Seat-Film-Roll-for-NAVISANI-NS220-Toilet-Seats.jpg_300x300.jpg" alt="product 1">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6C8Xsvk91SQb4m_kSF_m9mWRo-YUtBEUf37rHwaBxS6GLUEiEKYWheZWWAV1uuWQ5_QY&usqp=CAU" alt="product 2">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcDMhHB09IDQR5Hqe6bsj80kbw8-o1N1cFLsdXmlsuYQYVB6mw7Yjkhp2gfbI-6h6V1ss&usqp=CAU" alt="product 3">
+      </div>
+    </section>
+
+    <section id="materials">
+      <h2>Расширенные материалы</h2>
+      <div class="materials">
+        <div class="mat">
+          <h4>Спецификация устройства</h4>
+          <p class="muted">Полные размеры, вес, требования по питанию, материал покрытия и инструкция по монтажу.</p>
+          <div style="margin-top:10px"><button class="btn primary" onclick="downloadSpec()");>Скачать спецификацию</button></div>
+        </div>
+        <div class="mat">
+          <h4>Маркетинговая брошюра</h4>
+          <p class="muted">Готовая презентация для покупателей — PDF с преимуществами, тарифами и примерами внедрений.</p>
+          <div style="margin-top:10px"><button class="btn primary" onclick="downloadBrochure()">Скачать брошюру</button></div>
+        </div>
+        <div class="mat">
+          <h4>Видео-инструкция</h4>
+          <p class="muted">Короткое обучающее видео по установке и замене картриджа (демо для персонала).</p>
+          <div style="margin-top:10px"><a href="https://www.youtube.com/results?search_query=navisani" target="_blank"><button class="btn ghost">Посмотреть на YouTube</button></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <h2>Отзывы (демо)</h2>
+      <div class="reviews">
+        <div class="rev"><strong>Отель "Sunrise" — Менеджер</strong><p class="muted">«После установки TazaPak жалоб на гигиену стало на 70% меньше. Гости замечают чистоту.»</p></div>
+        <div class="rev"><strong>Ресторан "Sakura" — Шеф</strong><p class="muted">«Простой уход и экономия на расходниках — нам выгодно и удобно.»</p></div>
+        <div class="rev"><strong>Клиника "Mercy" — Глав.врач</strong><p class="muted">«Арендная модель с бесплатной пленкой идеально подошла — мы экономим на обслуживании.»</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Контакты и заказ</h2>
+      <div class="contact">
+        <div>
+          <p class="muted"><strong>Менеджер по продажам:</strong> Аслан</p>
+          <p class="muted"><strong>WhatsApp / звонок:</strong> <a href="https://wa.me/77066376920" target="_blank">+7 706 637 6920</a></p>
+          <p class="muted"><strong>Город:</strong> Шымкент</p>
+          <p class="muted"><strong>Работаем:</strong> по всему Казахстану</p>
+
+          <h4 style="margin-top:18px">Форма запроса</h4>
+          <form onsubmit="event.preventDefault();sendRequest();" style="display:flex;flex-direction:column;gap:8px;max-width:520px">
+            <input id="name" placeholder="Ваше имя" required style="padding:10px;border-radius:8px;border:1px solid #e7e9eb">
+            <input id="phone" placeholder="Телефон или Email" required style="padding:10px;border-radius:8px;border:1px solid #e7e9eb">
+            <textarea id="note" placeholder="Коротко о задаче" style="padding:10px;border-radius:8px;border:1px solid #e7e9eb;min-height:100px"></textarea>
+            <div style="display:flex;gap:8px;justify-content:flex-end">
+              <button class="btn ghost" type="reset">Очистить</button>
+              <button class="btn primary" type="submit">Отправить (WhatsApp)</button>
+            </div>
+          </form>
+        </div>
+        <div class="map">
+          <iframe src="https://www.google.com/maps?q=Shymkent&output=embed" style="width:100%;height:360px;border:0"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container center">
+      <div style="max-width:900px;text-align:center">
+        <div style="font-weight:800;font-size:18px">Готовы обсудить внедрение?</div>
+        <div style="margin-top:8px">Свяжитесь с нами в WhatsApp: <a href="https://wa.me/77066376920" style="color:var(--accent-2)">+7 706 637 6920</a></div>
+        <div style="margin-top:12px;color:rgba(255,255,255,0.85)">© TazaPak — презентация продукта. Адаптация Navisani под локальные рынки.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function downloadBrochure(){
+      const txt = `TazaPak — Умное сиденье\n\nПакеты:\n- Базовый: сиденье бесплатно, рулон 3000 ₸ (≈130 использований)\n- Аренда: 50 000 ₸/мес (пленка бесплатно)\n- Покупка: 250 000 ₸ (рулон 2500 ₸)\n- Корпоратив: индивидуально\n\nКонтакты:\nАслан, WhatsApp: +7 706 637 6920\nГород: Шымкент`;
+      const blob = new Blob([txt],{type:'text/plain'});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'TazaPak_brochure.txt';
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }
+    function downloadSpec(){
+      const txt = `TazaPak — Спецификация\n\nРазмеры: 420x360x120 мм\nВес: 3.2 кг\nПитание: 12V/1A или батарея (опция)\nПленка: 10-25 мкм, ширина 360 мм\nГарантия: 12 месяцев`;
+      const blob = new Blob([txt],{type:'text/plain'});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'TazaPak_spec.txt';
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }
+    function sendRequest(){
+      const name = document.getElementById('name').value || 'Клиент';
+      const phone = document.getElementById('phone').value || '';
+      const note = document.getElementById('note').value || '';
+      const text = encodeURIComponent(`Запрос от ${name} (${phone})\n${note}`);
+      window.open('https://wa.me/77066376920?text='+text,'_blank');
+      alert('Окно WhatsApp откроется для отправки запроса.');
+    }
+  </script>
+</body>
+</html>
